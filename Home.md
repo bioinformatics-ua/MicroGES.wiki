@@ -6,15 +6,20 @@
 
 MicroGES is an R package that provides a suite of tools for identifying gene expression signatures in microarray datasets. It includes functions for preprocessing microarray data, performing differential expression analysis, and training machine learning models for classification. The package includes the following files:
 
-- `batchRemoval_ComBat.R`: Contains functions for batch removal using the ComBat algorithm.
-- `batchRemoval_fsva.R`: Contains functions for batch removal using the FSVA algorithm.
-- `featureSelection_limma.R`: Contains functions for feature selection using the limma package.
-- `linearSvm.R`: Contains functions for training a linear support vector machine for classification.
-- `neuralNetwork.R`: Contains functions for training a neural network for classification.
-- `plot_mds.R`: Contains functions for visualizing microarray data using multidimensional scaling.
-- `preprocessing_affymetrix.R`: Contains functions for preprocessing Affymetrix microarray data.
-- `preprocessing_illumina.R`: Contains functions for preprocessing Illumina microarray data.
-- `randomForest.R`: Contains functions for training a random forest for classification.
+- Preprocessing:
+  - `preprocessing_affymetrix.R`: Preprocess Affymetrix microarray data.
+  - `preprocessing_illumina.R`: Preprocess Illumina microarray data.
+  - `batchRemoval_ComBat.R`: Remove batch effects using the ComBat algorithm.
+  - `batchRemoval_fsva.R`: Remove batch effects using the fsva algorithm.
+- Differential expression:
+  - `featureSelection_limma.R`: Perform feature selection using limma.
+  - `plot_mds.R`: Plot multidimensional scaling (MDS) plots.
+- Machine learning:
+  - `linearSvm.R`: Train and evaluate a linear support vector machine (SVM).
+  - `neuralNetwork.R`: Train and evaluate a neural network.
+  - `randomForest.R`: Train and evaluate a random forest.
+  - `select_train_test.R`: Split a dataset into training and test sets.
+
 
 ## Installation
 
